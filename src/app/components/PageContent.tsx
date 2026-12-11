@@ -311,7 +311,7 @@ export default function PageContent({ locale }: { locale: string }) {
 
                   <div className="mt-2.5 flex justify-center md:mt-5">
                     <a
-                      href="https://tatapaytech.com"
+                      href="https://paysystem.dev/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group inline-flex w-full items-center justify-center gap-2 rounded-sm bg-white px-5 py-2.5 text-sm font-semibold text-ink-950 shadow-[0_0_40px_-8px_rgba(183,208,255,0.55)] transition-colors duration-200 hover:bg-brand-100 sm:w-auto md:gap-3 md:px-9 md:py-3.5 md:text-base"

@@ -1,8 +1,8 @@
 # 塔塔支付系统 - tata.sb
 
 [![塔塔支付系统](https://img.shields.io/badge/塔塔支付系统-专业海外支付解决方案-blue)](https://www.tata.sb/)
-[![海外支付系统搭建出租](https://img.shields.io/badge/海外支付系统搭建出租-印度孟加拉巴基斯坦缅甸-green)](https://tatapaytech.com)
-[![海外四方系统](https://img.shields.io/badge/海外四方系统出租-四方支付系统搭建-purple)](https://tatapaytech.com)
+[![海外支付系统搭建出租](https://img.shields.io/badge/海外支付系统搭建出租-印度孟加拉巴基斯坦缅甸-green)](https://paysystem.dev/)
+[![海外四方系统](https://img.shields.io/badge/海外四方系统出租-四方支付系统搭建-purple)](https://paysystem.dev/)
 
 ## 关于塔塔支付系统
 
@@ -30,7 +30,7 @@
 
 ### 官方联系方式
 
-- 🌐 **官方网站**：[tatapaytech.com](https://tatapaytech.com)
+- 🌐 **官方网站**：[paysystem.dev](https://paysystem.dev/)
 - 💬 **Telegram客服**：[@zfxt5](https://t.me/zfxt5) - 7×24小时专业服务
 - 📢 **Telegram频道**：[@thirdpartypaybuild](https://t.me/thirdpartypaybuild) - 最新资讯和系统更新通知
 - 🔖 **永久域名**：[tata.sb](https://www.tata.sb/) - 请收藏
