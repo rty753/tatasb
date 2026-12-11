@@ -27,6 +27,7 @@ import type { LucideIcon } from 'lucide-react';
 import { motion, MotionConfig } from 'framer-motion';
 import GridBackground from './GridBackground';
 import LanguageSwitcher from './LanguageSwitcher';
+import Footer from './Footer';
 
 const ease: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -442,15 +443,7 @@ export default function PageContent({ locale }: { locale: string }) {
           </main>
 
           {/* Footer */}
-          <footer className="mt-14 border-t border-white/[0.07] md:mt-28">
-            <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-6 text-center sm:flex-row sm:text-left md:py-8">
-              <p className="text-xs text-slate-500">{d.copyright}</p>
-              <span className="flex items-center gap-2 font-mono text-xs text-slate-500">
-                <StatusDot />
-                {d.bookmarkDomain}
-              </span>
-            </div>
-          </footer>
+          <Footer locale={locale} />
         </div>
       </div>
     </MotionConfig>
